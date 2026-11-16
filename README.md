@@ -1,45 +1,49 @@
-<h1 align="center">Bonjour, moi c'est Dona By 👋</h1>
+<p align="right">
+  🇬🇧 <b>English</b> · 🇫🇷 <a href="https://github.com/1donatien0/1donatien0/blob/main/README.fr.md">Français</a>
+</p>
+
+<h1 align="center">Hi, I'm Dona By 👋</h1>
 
 <p align="center">
   <a href="https://github.com/1donatien0">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F7768E&center=true&vCenter=true&width=520&lines=D%C3%A9veloppeur+web%2C+logiciel+et+mobile;Applications+Windows+en+C%23+%2F+.NET+8;Applications+Android+en+Kotlin+%2F+Compose;Bilingue+%3A+Fran%C3%A7ais+%26+Anglais" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F7768E&center=true&vCenter=true&width=520&lines=Web%2C+desktop+and+mobile+developer;Windows+apps+in+C%23+%2F+.NET+8;Android+apps+in+Kotlin+%2F+Compose;Bilingual%3A+French+%26+English" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/byakombe/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:byakombe@aol.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=1donatien0&style=for-the-badge&color=F7768E&label=VISITES" alt="Visites du profil" />
+  <img src="https://komarev.com/ghpvc/?username=1donatien0&style=for-the-badge&color=F7768E&label=VIEWS" alt="Profile views" />
 </p>
 
 ---
 
-### 👨‍💻 À propos de moi
+### 👨‍💻 About me
 
-- 🎓 Apprenant en programmation informatique, et geek assumé
-- 🛡️ Je développe des outils de sécurité gratuits pour Windows, sans compte, sans pub, sans télémétrie
-- 📱 Je publie des applications Android hors ligne sur Google Play
-- 🌍 Français (natif) et anglais (C1)
+- 🎓 Computer programming student, and proud geek
+- 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
+- 📱 I publish offline Android apps on Google Play
+- 🌍 French (native) and English (C1)
 
 ---
 
-### 🚀 Projets
+### 🚀 Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://sourceforge.net/projects/optiscan/">optiSCAN</a></h4>
-      <p>Scanner antivirus gratuit pour Windows 10/11, publié sur SourceForge. ClamAV + règles YARA, scan depuis le clic droit de l'Explorateur, quarantaine, export PDF des rapports et protection en temps réel en option.</p>
+      <p>Free antivirus scanner for Windows 10/11, published on SourceForge. ClamAV + YARA rules, right-click scanning from File Explorer, quarantine, PDF scan reports and optional real-time protection.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
         <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
         <img src="https://img.shields.io/badge/WPF-0C54C2?style=flat-square" />
-        <img src="https://img.shields.io/sourceforge/dt/optiscan?style=flat-square&label=t%C3%A9l%C3%A9chargements" />
+        <img src="https://img.shields.io/sourceforge/dt/optiscan?style=flat-square&label=downloads" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>⚔️ <a href="https://github.com/1donatien0/optiCOMBAT">optiCOMBAT</a></h4>
-      <p>Antivirus et optimiseur open source pour Windows. Interface WinUI 3, détection ClamAV et YARA. Aucun compte, aucune publicité, aucune télémétrie.</p>
+      <p>Open-source antivirus and optimizer for Windows. WinUI 3 interface, ClamAV and YARA detection. No account, no ads, no telemetry.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
         <img src="https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows&logoColor=white" />
@@ -50,7 +54,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🎶 <a href="https://1donatien0.github.io/nzw/">Nyimbo za Wokovu</a></h4>
-      <p>Recueil de 335 chants chrétiens (21 groupes thématiques), chant du jour, favoris, mode sombre. Entièrement hors ligne, publié sur Google Play.</p>
+      <p>A collection of 335 Christian songs in Swahili (21 themed groups), with song of the day, favourites and dark mode. Fully offline, published on Google Play.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
@@ -60,7 +64,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>📖 <a href="https://1donatien0.github.io/sainte-bible-politique/">Sainte Bible</a></h4>
-      <p>La Bible Louis Segond 1910 complète (66 livres, 31 102 versets), hors ligne. Recherche sans accents, surlignage en 4 couleurs, favoris et notes, verset du jour.</p>
+      <p>The complete Louis Segond 1910 French Bible (66 books, 31,102 verses), offline. Accent-insensitive search, 4-colour highlighting, favourites and notes, verse of the day.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
@@ -73,15 +77,15 @@
 
 ---
 
-### 🛠️ Stack technique
+### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,kotlin,androidstudio,python,js,html,css,mysql,git,github,githubactions,linux,windows&perline=7" alt="Stack technique" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,kotlin,androidstudio,python,js,html,css,mysql,git,github,githubactions,linux,windows&perline=7" alt="Tech stack" />
 </p>
 
 ---
 
-### 📊 Statistiques GitHub
+### 📊 GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=1donatien0&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
@@ -89,5 +93,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Graphique d'activité" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Activity graph" />
 </p>
