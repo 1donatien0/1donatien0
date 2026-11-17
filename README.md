@@ -63,7 +63,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>📖 <a href="https://1donatien0.github.io/sainte-bible-politique/">Sainte Bible</a></h4>
+      <h4>📖 <a href="https://1donatien0.github.io/bible/">Sainte Bible</a></h4>
       <p>The complete Louis Segond 1910 French Bible (66 books, 31,102 verses), offline. Accent-insensitive search, 4-colour highlighting, favourites and notes, verse of the day.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
