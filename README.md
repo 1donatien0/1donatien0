@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/byakombe/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:byakombe@aol.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:byakombe@aol.com"><img src="https://img.shields.io/badge/AOL-3399FF?style=for-the-badge" alt="AOL" /></a>
   <img src="https://komarev.com/ghpvc/?username=1donatien0&style=for-the-badge&color=F7768E&label=VIEWS" alt="Profile views" />
 </p>
 
@@ -33,7 +33,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://sourceforge.net/projects/optiscan/">optiSCAN</a></h4>
-      <p>Free antivirus scanner for Windows 10/11, published on SourceForge. ClamAV + YARA rules, right-click scanning from File Explorer, quarantine, PDF scan reports and optional real-time protection.</p>
+      <p>Free antivirus and optimizer for Windows 10/11, published on SourceForge. ClamAV + YARA rules, right-click scanning from File Explorer, quarantine, PDF scan reports and optional real-time protection.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
         <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
@@ -88,7 +88,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=1donatien0&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=1donatien0&show_icons=true&theme=radical&hide_border=true&hide=contribs" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1donatien0&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
 </p>
 
