@@ -73,6 +73,18 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/1donatien0/data-analysis-skill">data-analysis</a></h4>
+      <p>A finished Claude skill. A CSV, Excel, or JSON file becomes a self-contained HTML report: plain-language insights, KPI cards, charts, correlations, and data-quality alerts. The report is written in the language of the question.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square" />
+        <img src="https://img.shields.io/badge/CSV_%7C_Excel_%7C_JSON-555555?style=flat-square" />
+        <img src="https://img.shields.io/badge/MIT-22c55e?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
