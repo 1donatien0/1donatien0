@@ -74,7 +74,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center" valign="top">
       <h4>📊 <a href="https://github.com/1donatien0/data-analysis-skill">data-analysis</a></h4>
       <p>Compétence Claude finalisée. Un fichier CSV, Excel ou JSON devient un rapport HTML autonome : constats en langage clair, indicateurs, graphiques, corrélations et alertes de qualité. Le rapport est rédigé dans la langue de la question.</p>
       <p>
@@ -83,7 +83,6 @@
         <img src="https://img.shields.io/badge/MIT-22c55e?style=flat-square" />
       </p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
