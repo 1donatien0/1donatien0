@@ -23,6 +23,30 @@
 - 🎓 Computer programming student, and proud geek
 - 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
 - 📱 I publish offline Android apps on Google Play
+  🇬🇧 <b>English</b> · 🇫🇷 <a href="https://github.com/1donatien0/1donatien0/blob/main/README.fr.md">Français</a>
+</p>
+
+<h1 align="center">Hi, I'm Dona By 👋</h1>
+
+<p align="center">
+  <a href="https://github.com/1donatien0">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F7768E&center=true&vCenter=true&width=520&lines=Web%2C+desktop+and+mobile+developer;Windows+apps+in+C%23+%2F+.NET+8;Android+apps+in+Kotlin+%2F+Compose;Bilingual%3A+French+%26+English" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/byakombe/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:byakombe@aol.com"><img src="https://img.shields.io/badge/AOL-3399FF?style=for-the-badge" alt="AOL" /></a>
+  <img src="https://komarev.com/ghpvc/?username=1donatien0&style=for-the-badge&color=F7768E&label=VIEWS" alt="Profile views" />
+</p>
+
+---
+
+### 👨‍💻 About me
+
+- 🎓 Computer programming student, and proud geek
+- 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
+- 📱 I publish offline Android apps on Google Play
 - 🌍 French (native) and English (C1)
 
 ---
@@ -105,5 +129,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Activity graph" />
 </p>
