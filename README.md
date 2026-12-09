@@ -23,30 +23,6 @@
 - 🎓 Computer programming student, and proud geek
 - 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
 - 📱 I publish offline Android apps on Google Play
-  🇬🇧 <b>English</b> · 🇫🇷 <a href="https://github.com/1donatien0/1donatien0/blob/main/README.fr.md">Français</a>
-</p>
-
-<h1 align="center">Hi, I'm Dona By 👋</h1>
-
-<p align="center">
-  <a href="https://github.com/1donatien0">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F7768E&center=true&vCenter=true&width=520&lines=Web%2C+desktop+and+mobile+developer;Windows+apps+in+C%23+%2F+.NET+8;Android+apps+in+Kotlin+%2F+Compose;Bilingual%3A+French+%26+English" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/byakombe/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:byakombe@aol.com"><img src="https://img.shields.io/badge/AOL-3399FF?style=for-the-badge" alt="AOL" /></a>
-  <img src="https://komarev.com/ghpvc/?username=1donatien0&style=for-the-badge&color=F7768E&label=VIEWS" alt="Profile views" />
-</p>
-
----
-
-### 👨‍💻 About me
-
-- 🎓 Computer programming student, and proud geek
-- 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
-- 📱 I publish offline Android apps on Google Play
 - 🌍 French (native) and English (C1)
 
 ---
@@ -98,7 +74,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center" valign="top">
       <h4>📊 <a href="https://github.com/1donatien0/data-analysis-skill">data-analysis</a></h4>
       <p>A finished Claude skill. A CSV, Excel, or JSON file becomes a self-contained HTML report: plain-language insights, KPI cards, charts, correlations, and data-quality alerts. The report is written in the language of the question.</p>
       <p>
@@ -107,7 +83,6 @@
         <img src="https://img.shields.io/badge/MIT-22c55e?style=flat-square" />
       </p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
