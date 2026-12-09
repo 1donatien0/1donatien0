@@ -105,5 +105,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Graphique d'activité" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=1donatien0&theme=redical&hide_border=true&area=true" alt="Graphique d'activité" />
 </p>
