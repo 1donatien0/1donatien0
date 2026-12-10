@@ -43,11 +43,12 @@
     </td>
     <td width="50%" valign="top">
       <h4>⚔️ <a href="https://github.com/1donatien0/optiCOMBAT">optiCOMBAT</a></h4>
-      <p>Antivirus et optimiseur open source pour Windows. Interface WinUI 3, détection ClamAV et YARA. Aucun compte, aucune publicité, aucune télémétrie.</p>
+      <p>Antivirus et optimiseur open source pour Windows 10/11, <b>téléchargeable gratuitement sur GitHub</b> (<a href="https://github.com/1donatien0/optiCOMBAT/releases/latest">dernière version</a>). Détection efficace grâce à ClamAV, aux règles YARA et aux flux de menaces abuse.ch (MalwareBazaar, URLhaus, ThreatFox). Interface WinUI 3. Aucun compte, aucune publicité, aucune télémétrie.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
         <img src="https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows&logoColor=white" />
         <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/github/downloads/1donatien0/optiCOMBAT/total?style=flat-square&label=t%C3%A9l%C3%A9chargements" />
       </p>
     </td>
   </tr>
