@@ -23,7 +23,7 @@
 - 🎓 Apprenant en programmation informatique, et geek assumé
 - 🛡️ Je développe des outils de sécurité gratuits pour Windows, sans compte, sans pub, sans télémétrie
 - 📱 Je publie des applications Android hors ligne sur Google Play
-- 🌍 Français (natif) et anglais (C1)
+- 🌍 Français (natif) et anglais (courant)
 
 ---
 
