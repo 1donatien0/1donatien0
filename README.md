@@ -23,7 +23,7 @@
 - 🎓 Computer programming student, and proud geek
 - 🛡️ I build free security tools for Windows: no account, no ads, no telemetry
 - 📱 I publish offline Android apps on Google Play
-- 🌍 French (native) and English (C1)
+- 🌍 French (native) and English (fluent)
 
 ---
 
